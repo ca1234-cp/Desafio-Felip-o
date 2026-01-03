@@ -1,5 +1,5 @@
 let nomeDoHeroi = "Superman";
-let xpDoHeroi =  "1000";
+let xpDoHeroi = "1000";
 
 switch (xpDoHeroi) {
     case "1000":
@@ -24,7 +24,7 @@ switch (xpDoHeroi) {
         console.log("O herói é Imortal");
         break;
     case "11000":
-        default:
+    default:
         console.log("O herói é Radiante");
 
 }
