@@ -1,0 +1,5 @@
+let nomeDoHeroi = "Superman";
+let xpDoHeroi =  "1000";
+
+if (xpDoHeroi = 1000) {
+    console.log(`xpDohero será `);
